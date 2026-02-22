@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر باب القرية سلا</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+margin: 0;
+padding: 0;
+text-align: center;
+direction: rtl;
+}
+header {
+background: green;
+color: white;
+padding: 20px;
+font-size: 28px;
+}
+.container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+padding: 20px;
+}
+.product {
+background: white;
+margin: 10px;
+padding: 15px;
+width: 220px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.product img {
+width: 100%;
+border-radius: 10px;
+}
+button {
+background: green;
+color: white;
+border: none;
+padding: 12px;
+margin-top: 10px;
+cursor: pointer;
+border-radius: 5px;
+font-size: 16px;
+}
+button:hover {
+background: darkgreen;
+}
+footer {
+margin-top: 20px;
+padding: 15px;
+background: #222;
+color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+متجر باب القرية سلا
+</header>
+
+<div class="container">
+
+<div class="product">
+<img src="https://via.placeholder.com/220">
+<h3>زيت الزيتون</h3>
+<p>70 درهم</p>
+<button onclick="order('زيت الزيتون')">اطلب عبر WhatsApp</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/220">
+<h3>سكر</h3>
+<p>5 درهم</p>
+<button onclick="order('سكر')">اطلب عبر WhatsApp</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/220">
+<h3>أرز</h3>
+<p>12 درهم</p>
+<button onclick="order('أرز')">اطلب عبر WhatsApp</button>
+</div>
+
+</div>
+
+<footer>
+جميع الحقوق محفوظة © متجر باب القرية سلا
+</footer>
+
+<script>
+function order(product) {
+var phone = "212653536453";
+var message = "السلام عليكم، أريد طلب " + product + " من متجر باب القرية سلا";
+var url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
